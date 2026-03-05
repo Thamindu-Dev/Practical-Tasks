@@ -18,6 +18,7 @@ This repository serves as a portfolio of practical work completed across various
 ```
 Practical-Tasks/
 ├── AWS Cloud Technical Essentials/    # AWS course practical tasks
+├── My-python-projects-used-to-train-py-main/  # Python training projects
 ├── LICENSE                            # MIT License
 └── README.md                          # This file
 ```
@@ -27,9 +28,13 @@ Practical-Tasks/
 ### [☁️ AWS Cloud Technical Essentials](./AWS%20Cloud%20Technical%20Essentials)
 Practical tasks and assignments from the AWS Cloud Technical Essentials course.
 
+### [🐍 Python Projects](./My-python-projects-used-to-train-py-main)
+Collection of Python projects used for training and skill development.
+
 ## 🛠️ Technologies Covered
 
 - **Amazon Web Services (AWS)** - Cloud computing fundamentals and services
+- **Python** - Programming projects and training exercises
 
 *More technologies will be added as new projects are completed.*
 
